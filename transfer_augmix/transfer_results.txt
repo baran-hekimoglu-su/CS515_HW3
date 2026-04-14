@@ -1,0 +1,4 @@
+Teacher clean accuracy: 93.18%
+Student clean accuracy: 84.75%
+Teacher accuracy on teacher-crafted PGD-20 L_inf eps=4/255: 1.60%
+Student accuracy on transferred PGD-20 L_inf eps=4/255: 70.57%

@@ -1,0 +1,8 @@
+Teacher checkpoint: best_model_augmix.pt
+Teacher option: B
+Teacher params: 11173962
+Student params: 2296922
+Teacher approx FLOPs: 1115564052
+Student approx FLOPs: 192320532
+Final student CIFAR-10 loss: 0.4778
+Final student CIFAR-10 accuracy: 84.75%
